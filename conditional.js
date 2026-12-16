@@ -15,3 +15,4 @@ default:
     console.log("not a valid day:");  
     break ; 
 }
+
